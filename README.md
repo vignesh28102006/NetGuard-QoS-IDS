@@ -24,7 +24,7 @@
 Each machine learning track is conducted independently using a separate, dedicated dataset:
 * **Regression Track**: UNSW-NB15 dataset
 * **Classification Track**: CIC-IDS2017 dataset
-* **Clustering Track**: CTU-13 dataset
+* **Clustering Track**: NSL-KDD dataset
 
 ---
 
